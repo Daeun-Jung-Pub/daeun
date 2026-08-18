@@ -1,0 +1,169 @@
+.header {
+  width: 100%;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 10;
+  border-top: 20px solid #f0d0d6;
+}
+.header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  padding: 0 100px;
+  transform: scaleY(0);
+  transition: transform 0.3s ease-in-out;
+  transform-origin: top;
+  background: #fff;
+  box-shadow: 0 5px 10px 0 rgba(102, 102, 102, 0.1);
+}
+.header__nav {
+  width: 50%;
+  padding-left: 100px;
+}
+.header__nav__list {
+  display: flex;
+  gap: 100px;
+}
+.header__nav__menu {
+  font-size: 16px;
+  font-weight: 500;
+}
+.header__logo {
+  display: block;
+  width: 150px;
+}
+.header.scroll .header__inner {
+  transform: scaleY(1);
+}
+
+.main section {
+  width: 100%;
+  height: 100vh;
+}
+.main__vis {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.main__vis__img {
+  width: 50%;
+  height: 80%;
+  position: relative;
+  flex-shrink: 0;
+}
+.main__vis__mask {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+.main__vis__thumb {
+  width: 520px;
+  height: 100%;
+  max-height: 820px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  clip-path: url(#visBlobClip);
+}
+.main__vis__thumb figure {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  animation: visFade 18s linear infinite;
+}
+.main__vis__thumb figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.main__vis__thumb figure:nth-child(1) {
+  animation-delay: 0s;
+}
+.main__vis__thumb figure:nth-child(2) {
+  animation-delay: 3s;
+}
+.main__vis__thumb figure:nth-child(3) {
+  animation-delay: 6s;
+}
+.main__vis__thumb figure:nth-child(4) {
+  animation-delay: 9s;
+}
+.main__vis__thumb figure:nth-child(5) {
+  animation-delay: 12s;
+}
+.main__vis__thumb figure:nth-child(6) {
+  animation-delay: 15s;
+}
+.main__vis__thumb figure:first-child {
+  opacity: 1;
+}
+.main__vis__list {
+  padding-left: 100px;
+}
+.main__vis__list div {
+  display: flex;
+  font-size: 20px;
+  line-height: 30px;
+}
+.main__vis__list div:not(:last-child) {
+  margin-bottom: 16px;
+}
+.main__vis__list dt {
+  width: 80px;
+}
+.main__career {
+  background: #fcf5f5;
+}
+.main__career__list {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  gap: 20px;
+  padding: 0 100px;
+}
+.main__career__list li {
+  width: 100%;
+  padding: 20px 20px 40px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 15px 0 rgba(102, 102, 102, 0.1);
+}
+.main__career__thumb {
+  margin-bottom: 40px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.main__career__name {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+.main__career__name strong {
+  font-size: 20px;
+}
+.main__career__desc {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+@keyframes visFade {
+  0%, 14% {
+    opacity: 1;
+  }
+  20%, 100% {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .main__vis__thumb figure {
+    animation: none;
+  }
+  .main__vis__thumb figure:first-child {
+    opacity: 1;
+  }
+}
