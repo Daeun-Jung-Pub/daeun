@@ -207,6 +207,32 @@
             line-height: 24px;
         }
     }
+    &__contact{
+        height: auto !important;
+        padding: 100px 0;
+        background: #B87B93;
+        text-align: center;
+        color: #fff;
+        &__tit{
+            width: 300px;
+            margin: 0 auto 50px;
+        }
+        &__desc{
+            margin-bottom: 30px;
+            font-size: 20px;
+        }
+        &__mail, &__phone{
+            font-size: 24px;
+            font-weight: 500;
+            color: #fff;
+            animation: contactAni 2s infinite;
+        }
+        &__mail{
+            display: inline-block;
+            margin-right: 15px;
+            animation-delay: 1s;
+        }
+    }
 }
 body.popup-open{
     overflow: hidden;
@@ -352,3 +378,8 @@ body.popup-open{
     }
 }
 
+@keyframes contactAni{
+    50%{
+        opacity: 0.5;
+    }
+}

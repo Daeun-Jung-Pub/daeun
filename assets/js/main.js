@@ -160,3 +160,88 @@ document.addEventListener("DOMContentLoaded", () => {
   window.openPopPrj01 = () => openPopup("popPrj01");
   window.openPopPrj02 = () => openPopup("popPrj02");
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+  const contact = document.querySelector(".main__contact");
+  const desc = document.querySelector(".main__contact__desc");
+  if (!contact || !desc) return;
+
+  const text = desc.textContent.trim();
+  if (!text) return;
+
+  const chars = Array.from(text);
+  let typed = false;
+
+  desc.setAttribute("aria-label", text);
+  desc.style.minHeight = `${desc.offsetHeight}px`;
+  desc.textContent = "";
+
+  const showFullText = () => {
+    desc.textContent = text;
+  };
+
+  const typeText = () => {
+    if (typed) return;
+    typed = true;
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      showFullText();
+      return;
+    }
+
+    let index = 0;
+    const typeNext = () => {
+      desc.textContent += chars[index];
+      index += 1;
+      if (index < chars.length) {
+        window.setTimeout(typeNext, 70);
+      }
+    };
+
+    typeNext();
+  };
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting && entry.intersectionRatio >= 0.5) {
+          typeText();
+          observer.disconnect();
+        }
+      });
+    },
+    { threshold: 0.5 }
+  );
+
+  observer.observe(contact);
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+  const mailBtn = document.querySelector(".main__contact__mail");
+  if (!mailBtn) return;
+
+  const email = mailBtn.textContent.trim();
+  let copiedTimer = null;
+
+  mailBtn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(email);
+    } catch {
+      const input = document.createElement("input");
+      input.value = email;
+      document.body.appendChild(input);
+      input.select();
+      document.execCommand("copy");
+      input.remove();
+    }
+
+    mailBtn.classList.add("is-copied");
+    mailBtn.textContent = "복사 완료 !";
+
+    window.clearTimeout(copiedTimer);
+    copiedTimer = window.setTimeout(() => {
+      mailBtn.classList.remove("is-copied");
+      mailBtn.textContent = email;
+    }, 500);
+  });
+});

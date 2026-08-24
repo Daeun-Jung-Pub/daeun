@@ -211,6 +211,32 @@
   font-size: 16px;
   line-height: 24px;
 }
+.main__contact {
+  height: auto !important;
+  padding: 100px 0;
+  background: #B87B93;
+  text-align: center;
+  color: #fff;
+}
+.main__contact__tit {
+  width: 300px;
+  margin: 0 auto 50px;
+}
+.main__contact__desc {
+  margin-bottom: 30px;
+  font-size: 20px;
+}
+.main__contact__mail, .main__contact__phone {
+  font-size: 24px;
+  font-weight: 500;
+  color: #fff;
+  animation: contactAni 2s infinite;
+}
+.main__contact__mail {
+  display: inline-block;
+  margin-right: 15px;
+  animation-delay: 1s;
+}
 
 body.popup-open {
   overflow: hidden;
@@ -351,5 +377,10 @@ body.popup-open {
 @keyframes headerTopAni {
   100% {
     transform: scaleX(1);
+  }
+}
+@keyframes contactAni {
+  50% {
+    opacity: 0.5;
   }
 }
