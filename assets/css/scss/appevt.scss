@@ -1,0 +1,182 @@
+.appevt {
+    &__game {
+        &__cont {
+            width: 359px;
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            .game {
+                &__area {
+                    width: 336px;
+                    height: 573px;
+                    position: absolute;
+                    left: 50%;
+                    top: 12px;
+                    transform: translateX(-50%);
+                    border-radius: 25px;
+                    z-index: 10;
+                }
+
+                &__dimmed {
+                    width: 100%;
+                    height: 100%;
+                    border-radius: 25px;
+                    background: linear-gradient(178deg, #9bb0da 0%, #617db6 50%, #0d1e41 100%);
+                    mix-blend-mode: darken;
+                    opacity: 0.6;
+                }
+
+                &__btn {
+                    display: block;
+                    width: 159px;
+                    margin: 0 auto;
+                    transition: all 0.1s;
+
+                    &:focus {
+                        transform: scale(0.95);
+                    }
+                }
+
+                &__info {
+                    width: 100%;
+                    position: absolute;
+                    left: 0;
+                    top: 50%;
+                    transform: translateY(-50%);
+                }
+
+                &__ready {
+                    margin-bottom: 40px;
+                    font-family: 'lush' !important;
+                    font-size: 35px;
+                    line-height: 37px;
+                }
+
+                &__over {
+                    margin-bottom: 40px;
+                    font-family: 'lush' !important;
+                    font-size: 55px;
+                }
+            }
+
+            .textshadow {
+                color: #fff;
+                text-shadow:
+                    -1px -1px 0 rgba(51, 156, 221, 0.4),
+                    1px -1px 0 rgba(51, 156, 221, 0.4),
+                    -1px 1px 0 rgba(51, 156, 221, 0.4),
+                    1px 1px 0 rgba(51, 156, 221, 0.4),
+                    -1px 0 0 rgba(51, 156, 221, 0.4),
+                    1px 0 0 rgba(51, 156, 221, 0.4),
+                    0 -1px 0 rgba(51, 156, 221, 0.4),
+                    0 1px 0 rgba(51, 156, 221, 0.4);
+            }
+            
+            .frame {
+                width: 359px;
+                margin: 0 auto;
+                pointer-events: none;
+            }
+            
+            .time {
+                position: absolute;
+                top: 52.5px;
+                left: 75px;
+                font-size: 18px;
+                font-weight: 800;
+                letter-spacing: -0.03em;
+                pointer-events: none;
+                z-index: 4;
+            }
+            
+            .total {
+                position: absolute;
+                top: 52.5px;
+                left: 285px;
+                font-size: 18px;
+                font-weight: 800;
+                pointer-events: none;
+                z-index: 4;
+            }
+            
+            .prdlist {
+                width: 328px;
+                height: 470px;
+                position: absolute;
+                left: 15px;
+                top: 111.5px;
+                overflow: hidden;
+                border-radius: 25px;
+                z-index: 5;
+            }
+            
+            .prd {
+                width: 60px;
+                position: absolute;
+                top: 0;
+                visibility: hidden;
+                opacity: 0;
+                transform: scale(0.4);
+                transform-origin: center top;
+                transition: opacity 0.15s;
+                touch-action: manipulation;
+                cursor: pointer;
+                will-change: top, transform;
+                -webkit-tap-highlight-color: transparent;
+                user-select: none;
+            
+                img {
+                    pointer-events: none;
+                    display: block;
+                    width: 100%;
+                    transition: opacity 0.1s;
+                }
+            
+                .bubble {
+                    display: none;
+                    width: 60px;
+                    height: 60px;
+                    position: absolute;
+                    left: 50%;
+                    top: 50%;
+                    transform: translate(-50%, -50%);
+                    pointer-events: none;
+                    z-index: 2;
+                    background: none !important;
+                }
+            
+                &.is-active {
+                    visibility: visible;
+                    opacity: 1;
+                    pointer-events: auto;
+                }
+            
+                &.is-catching {
+                    pointer-events: none;
+            
+                    .bubble {
+                        display: block;
+                    }
+                }
+            
+                &.is-caught {
+                    visibility: hidden;
+                    opacity: 0;
+                    pointer-events: none;
+                }
+            
+                &.line1 {
+                    left: 54.5px;
+                }
+            
+                &.line2 {
+                    left: 132.5px;
+                }
+            
+                &.line3 {
+                    left: 210px;
+                }
+            }
+        }
+    }
+}
