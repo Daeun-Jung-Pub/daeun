@@ -125,6 +125,7 @@
             dt{
                 width: 80px;
             }
+            
         }
     }
     &__career{
@@ -210,7 +211,7 @@
     &__contact{
         height: auto !important;
         padding: 100px 0;
-        background: #B87B93;
+        background: #cf8ca7;
         text-align: center;
         color: #fff;
         &__tit{
@@ -347,6 +348,39 @@ body.popup-open{
                 content: "·";
                 display: inline-block;
                 margin-right: 5px;
+            }
+        }
+    }
+    &__career{
+        max-height: 600px;
+        padding-left: 50px;
+        overflow-y: auto;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        &::-webkit-scrollbar {
+            display: none;
+        }
+        li{
+            &:not(:last-child){
+                margin-bottom: 20px;
+            }
+        }
+        &__tit{
+            margin-bottom: 10px;
+            font-weight: 600;
+            font-size: 16px;
+        }
+        &__date{
+            color: #999;
+            font-size: 12px;
+            font-weight: 400;
+        }
+        &__desc{
+            font-size: 16px;
+            line-height: 24px;
+            color: #444;
+            strong{
+                display: block;
             }
         }
     }
