@@ -61,7 +61,7 @@
     section{
         width: 100%;
         height: 100vh;
-        min-width: 1280px;
+        min-width: 1260px;
     }
     &__vis{
         display: flex;
@@ -92,7 +92,7 @@
                 position: absolute;
                 inset: 0;
                 opacity: 0;
-                animation: visFade 18s linear infinite;
+                animation: visFade 12s linear infinite;
 
                 img{
                     display: block;
@@ -101,7 +101,7 @@
                     object-fit: cover;
                 }
 
-                @for $i from 1 through 6 {
+                @for $i from 1 through 4 {
                     &:nth-child(#{$i}){
                         animation-delay: #{($i - 1) * 3}s;
                     }
@@ -124,6 +124,7 @@
             }
             dt{
                 width: 80px;
+                flex: none;
             }
             
         }
@@ -388,10 +389,10 @@ body.popup-open{
 
 @keyframes visFade{
     0%,
-    14%{
+    20%{
         opacity: 1;
     }
-    20%,
+    25%,
     100%{
         opacity: 0;
     }
@@ -415,5 +416,124 @@ body.popup-open{
 @keyframes contactAni{
     50%{
         opacity: 0.5;
+    }
+}
+
+@media (max-width: 1280px){
+    .header{
+        &__inner{
+            min-width: 940px;
+            padding: 0 50px;
+        }
+        &__nav{
+            padding-left: 50px;
+            &__list{
+                gap: 50px;
+            }
+        }
+        &__logo{
+            width: 100px;
+        }
+    }
+    .main{
+        section{
+            min-width: 940px;
+            height: auto;
+        }
+        &__vis{
+            padding: 100px 0;
+            &__img{
+                height: 450px;
+            }
+            &__thumb{
+                width: 400px;
+            }
+            &__list{
+                padding-left: 50px;
+                div{
+                    font-size: 16px;
+                    line-height: 24px;
+                    &:not(:last-child){
+                        margin-bottom: 16px;
+                    }
+                }
+                dt{
+                    width: 60px;
+                }
+            }
+        }
+        &__career{
+            padding: 100px 0;
+            &__list{
+                display: block;
+                padding: 0 50px;
+                li{
+                    display: flex;
+                    align-items: center;
+                    padding: 50px 20px;
+                    &:not(:last-child){
+                        margin-bottom: 30px;
+                    }
+                }
+            }
+            &__thumb{
+                flex: none;
+                width: 320px;
+                margin: 0 30px 0 0;
+            }
+            &__name{
+                margin-bottom: 10px;
+                font-size: 14px;
+                strong{
+                    font-size: 16px;
+                }
+            }
+            &__desc{
+                font-size: 14px;
+                line-height: 20px;
+            }
+        }
+        &__prj{
+            &__cont{
+                padding: 0 50px;
+                &:nth-of-type(2n-1){
+                    .main__prj__thumb{
+                        margin-right: 50px;
+                    }
+                }
+                &:nth-of-type(2n){
+                    .main__prj__thumb{
+                        margin-left: 50px;
+                    }
+                }
+            }
+            &__thumb{
+                width: 300px;
+            }
+            &__name{
+                font-size: 16px;
+            }
+            &__etc{
+                font-size: 14px;
+            }
+            &__desc{
+                font-size: 14px;
+                line-height: 20px;
+            }
+        }
+        &__contact{
+            padding: 50px 0; 
+            &__tit{
+                width: 180px;
+                margin: 0 auto 30px;
+            }
+            &__desc{
+                margin-bottom: 20px;
+                font-size: 16px;
+            }
+            &__mail, &__phone{
+                font-size: 20px;
+            }
+        }
     }
 }

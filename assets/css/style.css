@@ -59,7 +59,7 @@
 .main section {
   width: 100%;
   height: 100vh;
-  min-width: 1280px;
+  min-width: 1260px;
 }
 .main__vis {
   display: flex;
@@ -91,7 +91,7 @@
   position: absolute;
   inset: 0;
   opacity: 0;
-  animation: visFade 18s linear infinite;
+  animation: visFade 12s linear infinite;
 }
 .main__vis__thumb figure img {
   display: block;
@@ -112,12 +112,6 @@
 .main__vis__thumb figure:nth-child(4) {
   animation-delay: 9s;
 }
-.main__vis__thumb figure:nth-child(5) {
-  animation-delay: 12s;
-}
-.main__vis__thumb figure:nth-child(6) {
-  animation-delay: 15s;
-}
 .main__vis__thumb figure:first-child {
   opacity: 1;
 }
@@ -134,6 +128,7 @@
 }
 .main__vis__list dt {
   width: 80px;
+  flex: none;
 }
 .main__career {
   background: #fcf5f5;
@@ -390,10 +385,10 @@ body.popup-open {
 }
 
 @keyframes visFade {
-  0%, 14% {
+  0%, 20% {
     opacity: 1;
   }
-  20%, 100% {
+  25%, 100% {
     opacity: 0;
   }
 }
@@ -413,5 +408,113 @@ body.popup-open {
 @keyframes contactAni {
   50% {
     opacity: 0.5;
+  }
+}
+@media (max-width: 1280px) {
+  .header__inner {
+    min-width: 940px;
+    padding: 0 50px;
+  }
+  .header__nav {
+    padding-left: 50px;
+  }
+  .header__nav__list {
+    gap: 50px;
+  }
+  .header__logo {
+    width: 100px;
+  }
+  .main section {
+    min-width: 940px;
+    height: auto;
+  }
+  .main__vis {
+    padding: 100px 0;
+  }
+  .main__vis__img {
+    height: 450px;
+  }
+  .main__vis__thumb {
+    width: 400px;
+  }
+  .main__vis__list {
+    padding-left: 50px;
+  }
+  .main__vis__list div {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .main__vis__list div:not(:last-child) {
+    margin-bottom: 16px;
+  }
+  .main__vis__list dt {
+    width: 60px;
+  }
+  .main__career {
+    padding: 100px 0;
+  }
+  .main__career__list {
+    display: block;
+    padding: 0 50px;
+  }
+  .main__career__list li {
+    display: flex;
+    align-items: center;
+    padding: 50px 20px;
+  }
+  .main__career__list li:not(:last-child) {
+    margin-bottom: 30px;
+  }
+  .main__career__thumb {
+    flex: none;
+    width: 320px;
+    margin: 0 30px 0 0;
+  }
+  .main__career__name {
+    margin-bottom: 10px;
+    font-size: 14px;
+  }
+  .main__career__name strong {
+    font-size: 16px;
+  }
+  .main__career__desc {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .main__prj__cont {
+    padding: 0 50px;
+  }
+  .main__prj__cont:nth-of-type(2n-1) .main__prj__thumb {
+    margin-right: 50px;
+  }
+  .main__prj__cont:nth-of-type(2n) .main__prj__thumb {
+    margin-left: 50px;
+  }
+  .main__prj__thumb {
+    width: 300px;
+  }
+  .main__prj__name {
+    font-size: 16px;
+  }
+  .main__prj__etc {
+    font-size: 14px;
+  }
+  .main__prj__desc {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .main__contact {
+    padding: 50px 0;
+  }
+  .main__contact__tit {
+    width: 180px;
+    margin: 0 auto 30px;
+  }
+  .main__contact__desc {
+    margin-bottom: 20px;
+    font-size: 16px;
+  }
+  .main__contact__mail, .main__contact__phone {
+    font-size: 20px;
   }
 }
