@@ -536,4 +536,35 @@ body.popup-open{
             }
         }
     }
+    .popup{
+        
+        &__cont{
+            max-width: 900px;
+            padding: 30px 50px;
+        }
+        &__close{
+            width: 20px;
+            height: 20px;
+            right: 18px;
+            top: 18px;
+            &::before,
+            &::after{
+                width: 15px;
+            }
+        }
+        &__info{
+            padding-left: 30px;
+            &__code {
+                padding: 18px 24px;
+                font-size: 12px;
+                line-height: 18px;
+                .type {
+                    font-size: 10px;
+                }
+                &:not(:last-child){
+                    margin-bottom: 30px;
+                }
+            }
+        }
+    }
 }
