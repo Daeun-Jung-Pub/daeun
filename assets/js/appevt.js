@@ -1,4 +1,5 @@
 (function () {
+    function initGame() {
     var GAME_DURATION = 10000;
     var FALL_DURATION = 2800;
     var SPAWN_COUNT = 20;
@@ -389,4 +390,11 @@
 
     window.gameStart = gameStart;
     window.gameReset = gameReset;
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initGame);
+    } else {
+        initGame();
+    }
 })();
