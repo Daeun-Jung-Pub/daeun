@@ -545,3 +545,190 @@ body.popup-open {
     margin-bottom: 30px;
   }
 }
+@media (max-width: 960px) {
+  .header {
+    padding-top: 1.5625vw;
+  }
+  .header::before {
+    height: 1.5625vw;
+  }
+  .header__inner {
+    justify-content: space-between;
+    min-width: auto;
+    height: 8.3333333333vw;
+    padding: 0 4.1666666667vw;
+    box-shadow: 0 0.5208333333vw 1.0416666667vw 0 rgba(102, 102, 102, 0.1);
+  }
+  .header__nav {
+    width: auto;
+  }
+  .header__nav__list {
+    gap: 4.1666666667vw;
+  }
+  .header__nav__menu {
+    font-size: 2.0833333333vw;
+  }
+  .header__logo {
+    width: 15.625vw;
+  }
+  .main section {
+    min-width: auto;
+  }
+  .main__vis {
+    display: block;
+    padding: 8.3333333333vw 4.1666666667vw;
+  }
+  .main__vis__img {
+    width: 100%;
+    height: 62.5vw;
+  }
+  .main__vis__thumb {
+    width: 52.0833333333vw;
+    max-height: unset;
+  }
+  .main__vis__list {
+    padding: 4.1666666667vw 0 0;
+  }
+  .main__vis__list div {
+    font-size: 2.0833333333vw;
+    line-height: 3.125vw;
+  }
+  .main__vis__list div:not(:last-child) {
+    margin-bottom: 1.6666666667vw;
+  }
+  .main__vis__list dt {
+    width: 12.5vw;
+  }
+  .main__career {
+    padding: 8.3333333333vw 0;
+  }
+  .main__career__list {
+    padding: 0 4.1666666667vw;
+  }
+  .main__career__list li {
+    display: block;
+    padding: 4.1666666667vw;
+  }
+  .main__career__thumb {
+    width: 80%;
+    margin: 0 auto 4.1666666667vw;
+  }
+  .main__career__name {
+    margin-bottom: 2.9166666667vw;
+    font-size: 2.0833333333vw;
+  }
+  .main__career__name strong {
+    font-size: 2.5vw;
+  }
+  .main__career__desc {
+    font-size: 2.0833333333vw;
+    line-height: 3.125vw;
+  }
+  .main__prj {
+    padding: 8.3333333333vw 4.1666666667vw;
+  }
+  .main__prj__cont {
+    padding: 0;
+  }
+  .main__prj__cont:nth-of-type(2n-1) .main__prj__thumb {
+    margin-right: 4.1666666667vw;
+  }
+  .main__prj__cont:nth-of-type(2n) .main__prj__thumb {
+    margin-left: 4.1666666667vw;
+  }
+  .main__prj__cont:not(:last-child) {
+    margin-bottom: 5.2083333333vw;
+  }
+  .main__prj__thumb {
+    width: 36.4583333333vw;
+    border-radius: 1.0416666667vw;
+  }
+  .main__prj__name {
+    margin-bottom: 2.0833333333vw;
+    font-size: 2.5vw;
+  }
+  .main__prj__etc {
+    margin-bottom: 2.0833333333vw;
+    font-size: 2.0833333333vw;
+  }
+  .main__prj__desc {
+    font-size: 2.0833333333vw;
+    line-height: 3.125vw;
+  }
+  .main__contact {
+    padding: 8.3333333333vw 0;
+  }
+  .main__contact__tit {
+    width: 31.25vw;
+    margin: 0 auto 5.2083333333vw;
+  }
+  .main__contact__desc {
+    margin-bottom: 3.125vw;
+    font-size: 2.0833333333vw;
+  }
+  .main__contact__mail, .main__contact__phone {
+    font-size: 2.5vw;
+    font-weight: 500;
+  }
+  .popup__cont {
+    display: block;
+    max-width: 83.3333333333vw;
+    max-height: 80vh;
+    padding: 5.2083333333vw 4.1666666667vw;
+    overflow: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .popup__cont::-webkit-scrollbar {
+    display: none;
+  }
+  .popup__close {
+    width: 3.3333333333vw;
+    height: 3.3333333333vw;
+    right: 2.5vw;
+    top: 2.5vw;
+  }
+  .popup__close::before, .popup__close::after {
+    width: 2.0833333333vw;
+    height: 0.2083333333vw;
+  }
+  .popup__info {
+    max-height: auto;
+    padding-left: 0;
+  }
+  .popup__info__code {
+    padding: 2.5vw 2.9166666667vw;
+    border-radius: 0.8333333333vw;
+    font-size: 2.0833333333vw;
+    line-height: 3.125vw;
+  }
+  .popup__info__code .type {
+    font-size: 1.4583333333vw;
+  }
+  .popup__info__code:not(:last-child) {
+    margin-bottom: 5.2083333333vw;
+  }
+  .popup__info__desc {
+    margin-bottom: 1.5625vw;
+    font-size: 2.0833333333vw;
+    line-height: 3.125vw;
+  }
+  .popup__career {
+    max-height: auto;
+    padding-left: 0;
+  }
+  .popup__career li:not(:last-child) {
+    margin-bottom: 2.0833333333vw;
+  }
+  .popup__career__tit {
+    margin-bottom: 1.0416666667vw;
+    font-size: 2.0833333333vw;
+  }
+  .popup__career__date {
+    font-size: 1.6666666667vw;
+  }
+  .popup__career__desc {
+    font-size: 2.0833333333vw;
+    line-height: 3.125vw;
+  }
+}

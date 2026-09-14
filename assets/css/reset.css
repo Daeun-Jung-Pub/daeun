@@ -87,6 +87,7 @@ html {
 }
 
 body {
+  width: 100%;
   line-height: 1;
   color: #222;
   font-size: 12px;
