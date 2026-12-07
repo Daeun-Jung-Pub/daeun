@@ -177,6 +177,22 @@
         </article>
         <article class="main__prj__cont" data-aos="fade-up">
           <div class="main__prj__info">
+            <p class="main__prj__name">베일러선 홈페이지 제작</p>
+            <p class="main__prj__etc">2023.11 / 100% 개인 퍼블리싱</p>
+            <p class="main__prj__desc">
+              메인 페이지의 <strong>화면 분할 전환 애니메이션과</strong> 스크롤 연동 모션을 구현하고, <br>요소별 움직임과 타이밍을 세밀하게 조정했습니다.<br>
+              또한 마우스 호버에 반응하는 인터랙션을 자연스럽게 연결하여<br>
+              역동적이면서도 일관된 사용자 경험을 구현했습니다.
+          </p>
+          </div>
+          <a href="https://www.sundent.co.kr/" target="_blank" rel="noopener noreferrer">
+            <figure class="main__prj__thumb">
+              <img src="./assets/images/main_baylor.gif" alt="베일러선 치과 홈페이지">
+            </figure>
+          </a>
+        </article>
+        <article class="main__prj__cont" data-aos="fade-up">
+          <div class="main__prj__info">
             <p class="main__prj__name">에이전시에서의 더 많은 프로젝트 경험</p>
             <p class="main__prj__desc">이미지를 클릭하고 확인해보세요 -></p>
           </div>
@@ -366,94 +382,94 @@ return true;
         </div>
       </div>
       ```html
-<div class="popup" id="popPrj04" role="dialog" aria-modal="true">
-    <div class="popup__dimmed" data-popup-close></div>
-    <div class="popup__cont">
-        <button type="button" class="popup__close" data-popup-close aria-label="닫기"></button>
-        <div class="popup__info">
+      <div class="popup" id="popPrj04" role="dialog" aria-modal="true">
+          <div class="popup__dimmed" data-popup-close></div>
+          <div class="popup__cont">
+              <button type="button" class="popup__close" data-popup-close aria-label="닫기"></button>
+              <div class="popup__info">
 
-            <p class="popup__info__desc">
-                Swiper의 slideChange 이벤트를 활용하여 활성화된 슬라이드의 영상만 재생하고, <br>
-                비활성 슬라이드의 영상은 일시 정지 및 초기화하여 불필요한 리소스 사용을 최소화
-            </p>
-            <div class="popup__info__code">
-                <span class="type">JavaScript</span>
-                <pre class="code"><code>on: {
-    slideChange: function () {
-        var allVideos = document.querySelectorAll(
-            ".main__vis__swiper .main__vis__img video"
-        );
+                  <p class="popup__info__desc">
+                      Swiper의 slideChange 이벤트를 활용하여 활성화된 슬라이드의 영상만 재생하고, <br>
+                      비활성 슬라이드의 영상은 일시 정지 및 초기화하여 불필요한 리소스 사용을 최소화
+                  </p>
+                  <div class="popup__info__code">
+                      <span class="type">JavaScript</span>
+                      <pre class="code"><code>on: {
+          slideChange: function () {
+              var allVideos = document.querySelectorAll(
+                  ".main__vis__swiper .main__vis__img video"
+              );
 
-        allVideos.forEach(function (video) {
-            video.pause();
-            video.currentTime = 0;
-        });
+              allVideos.forEach(function (video) {
+                  video.pause();
+                  video.currentTime = 0;
+              });
 
-        var activeSlide = this.slides[this.activeIndex];
-        var video = activeSlide.querySelector(
-            ".main__vis__img video"
-        );
+              var activeSlide = this.slides[this.activeIndex];
+              var video = activeSlide.querySelector(
+                  ".main__vis__img video"
+              );
 
-        if (video) video.play();
-    },
-}</code></pre>
-            </div>
+              if (video) video.play();
+          },
+      }</code></pre>
+                  </div>
 
-            <p class="popup__info__desc">
-                Lottie 라이브러리를 적용하여 SVG 기반의 벡터 애니메이션을 구현하고, <br>
-                별도의 이미지 제작 없이 JSON 데이터를 활용해 선명하고 유연한 모션 인터랙션 제공
-            </p>
-            <div class="popup__info__code">
-                <span class="type">JavaScript</span>
-                <pre class="code"><code>var animation = lottie.loadAnimation({
-    container: document.getElementById("quickSecretbox"),
-    renderer: "svg",
-    loop: true,
-    autoplay: true,
-    path: "../images/main/quick_secretbox.json",
-});</code></pre>
-            </div>
+                  <p class="popup__info__desc">
+                      Lottie 라이브러리를 적용하여 SVG 기반의 벡터 애니메이션을 구현하고, <br>
+                      별도의 이미지 제작 없이 JSON 데이터를 활용해 선명하고 유연한 모션 인터랙션 제공
+                  </p>
+                  <div class="popup__info__code">
+                      <span class="type">JavaScript</span>
+                      <pre class="code"><code>var animation = lottie.loadAnimation({
+          container: document.getElementById("quickSecretbox"),
+          renderer: "svg",
+          loop: true,
+          autoplay: true,
+          path: "../images/main/quick_secretbox.json",
+      });</code></pre>
+                  </div>
 
-            <p class="popup__info__desc">
-                JavaScript Date 객체를 활용해 요일별 슬라이드 노출을 자동화하고, <br>
-                특정 휴무 기간에는 별도 슬라이드를 노출하도록 예외 조건을 추가하여 <br>
-                운영 일정에 유연하게 대응하는 콘텐츠 구성
-            </p>
-            <div class="popup__info__code">
-                <span class="type">JavaScript</span>
-                <pre class="code"><code>function getDaySlideIndex() {
-    const now = new Date();
+                  <p class="popup__info__desc">
+                      JavaScript Date 객체를 활용해 요일별 슬라이드 노출을 자동화하고, <br>
+                      특정 휴무 기간에는 별도 슬라이드를 노출하도록 예외 조건을 추가하여 <br>
+                      운영 일정에 유연하게 대응하는 콘텐츠 구성
+                  </p>
+                  <div class="popup__info__code">
+                      <span class="type">JavaScript</span>
+                      <pre class="code"><code>function getDaySlideIndex() {
+          const now = new Date();
 
-    const start = new Date("2026-04-30T00:00:00");
-    const end = new Date("2026-05-06T23:59:59");
+          const start = new Date("2026-04-30T00:00:00");
+          const end = new Date("2026-05-06T23:59:59");
 
-    if (now >= start && now <= end) {
-        return 4;
-    }
+          if (now >= start && now <= end) {
+              return 4;
+          }
 
-    const day = now.getDay();
+          const day = now.getDay();
 
-    if (day === 0 || day === 6) return 5;
-    return day - 1;
-}
+          if (day === 0 || day === 6) return 5;
+          return day - 1;
+      }
 
-const fresh4Swiper = new Swiper(".main__fresh4__cont", {
-    initialSlide: getDaySlideIndex(),
-    allowTouchMove: getDaySlideIndex() !== 4,
-    on: {
-        init() {
-            controlSlideVideos(this);
-        },
-        slideChangeTransitionEnd() {
-            controlSlideVideos(this);
-        },
-    },
-});</code></pre>
-            </div>
+      const fresh4Swiper = new Swiper(".main__fresh4__cont", {
+          initialSlide: getDaySlideIndex(),
+          allowTouchMove: getDaySlideIndex() !== 4,
+          on: {
+              init() {
+                  controlSlideVideos(this);
+              },
+              slideChangeTransitionEnd() {
+                  controlSlideVideos(this);
+              },
+          },
+      });</code></pre>
+                  </div>
 
-        </div>
-    </div>
-</div>
+              </div>
+          </div>
+      </div>
 ```
       <div class="popup" id="popPrj03" role="dialog" aria-modal="true">
         <div class="popup__dimmed" data-popup-close></div>
